@@ -12,5 +12,5 @@
 </div>
 
 <p align="center">
-<a href="https://portfolio-nine-nu-dbdtou2viu.vercel.app">portfolio</a> &nbsp;/&nbsp; <a href="https://linkedin.com/in/taksheelrawat">linkedin</a> &nbsp;/&nbsp; <a href="https://github.com/TaksheelSingh">github</a> &nbsp;/&nbsp; <a href="mailto:taksheelrawat27@gmail.com">email</a>
+<!-- <a href="https://portfolio-nine-nu-dbdtou2viu.vercel.app">portfolio</a> &nbsp;/&nbsp; --> <a href="https://linkedin.com/in/taksheelrawat">linkedin</a> &nbsp;/&nbsp; <a href="https://github.com/TaksheelSingh">github</a> &nbsp;/&nbsp; <a href="mailto:taksheelrawat27@gmail.com">email</a>
 </p>
